@@ -21,8 +21,8 @@
 # **[Best Digital Marketing Agency in Imo](https://getbacklinks.ng/agencies/digital-marketing-agency-in-imo)**
 # **[Best Digital Marketing Agency in Jigawa](https://getbacklinks.ng/agencies/digital-marketing-agency-in-jigawa)**
 # **[Best Digital Marketing Agency in Kaduna](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kaduna)**
-# **[Best Digital Marketing Agency in Kano](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kaduna)**
-# **[Best Digital Marketing Agency in Katsina](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kano)**
+# **[Best Digital Marketing Agency in Kano](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kano)**
+# **[Best Digital Marketing Agency in Katsina](https://getbacklinks.ng/agencies/digital-marketing-agency-in-Katsina)**
 # **[Best Digital Marketing Agency in Kebbi](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kebbi)**
 # **[Best Digital Marketing Agency in Kogi](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kogi)**
 # **[Best Digital Marketing Agency in Kwara](https://getbacklinks.ng/agencies/digital-marketing-agency-in-kwara)**
